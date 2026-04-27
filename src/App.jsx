@@ -47,17 +47,28 @@ function BulletGroup({ items, columns = false }) {
   );
 }
 
-function PendingCard({ title, note }) {
+function ReferenceList({ items }) {
   return (
-    <div className="rounded-[1.5rem] border border-dashed border-amber-300 bg-amber-50/80 p-6">
-      <p className="text-xs font-semibold uppercase tracking-[0.24em] text-amber-800">
-        {title}
-      </p>
-      <p className="mt-3 text-2xl font-serif-display text-slate-900">
-        Pendiente por completar
-      </p>
-      <p className="mt-3 text-base leading-7 text-slate-700">{note}</p>
-    </div>
+    <ol className="grid gap-3">
+      {items.map((item) => (
+        <li
+          key={item.text}
+          className="rounded-[1.25rem] border border-slate-200 bg-slate-50/80 px-4 py-4"
+        >
+          <p className="text-base leading-7 text-slate-700">{item.text}</p>
+          {item.url ? (
+            <a
+              href={item.url}
+              target="_blank"
+              rel="noreferrer"
+              className="mt-3 inline-flex text-sm font-semibold text-sky-800 transition hover:text-sky-600"
+            >
+              Consultar fuente
+            </a>
+          ) : null}
+        </li>
+      ))}
+    </ol>
   );
 }
 
@@ -414,7 +425,16 @@ export default function App() {
         </SectionCard>
 
         <SectionCard id="video-pitch" eyebrow="10. Video Pitch" title="Video Pitch">
-          <PendingCard title="Estado" note={project.videoPitch.note} />
+          <div className="overflow-hidden rounded-[1.75rem] border border-slate-200 bg-slate-950 shadow-[0_18px_80px_rgba(15,23,42,0.16)]">
+            <video
+              controls
+              preload="metadata"
+              className="aspect-video w-full bg-slate-950"
+            >
+              <source src={project.videoPitch.localSrc} type="video/mp4" />
+              Tu navegador no soporta la reproducción directa de video.
+            </video>
+          </div>
         </SectionCard>
 
         <SectionCard id="uso-etico" eyebrow="11. IA y autoría" title="Uso ético de la inteligencia artificial">
@@ -431,38 +451,52 @@ export default function App() {
           </div>
         </SectionCard>
 
-        <SectionCard id="referencias" eyebrow="12. Referencias" title="Referencias">
-          <div className="grid gap-6 xl:grid-cols-[0.75fr_1.25fr]">
-            <PendingCard title="Estado del apartado" note={project.references.note} />
-            <div className="rounded-[1.75rem] border border-slate-200 bg-white p-6">
-              <p className="text-xs font-semibold uppercase tracking-[0.24em] text-slate-600">
-                Autores citados en el cuerpo del documento
-              </p>
-              <div className="mt-4">
-                <BulletGroup items={project.references.citedAuthors} columns />
+        <SectionCard
+          id="conclusiones"
+          eyebrow="12. Cierre"
+          title="Conclusiones y alcance de la validación"
+        >
+          <div className="grid gap-6 xl:grid-cols-[1.05fr_0.95fr]">
+            <ParagraphGroup items={project.conclusion.summary} />
+            <div className="space-y-5">
+              <div className="rounded-[1.75rem] border border-emerald-100 bg-emerald-50/85 p-6">
+                <p className="text-xs font-semibold uppercase tracking-[0.24em] text-emerald-800">
+                  Validación inicial
+                </p>
+                <p className="mt-4 text-lg leading-8 text-slate-700">
+                  {project.conclusion.validation}
+                </p>
+              </div>
+              <div className="rounded-[1.75rem] border border-slate-200 bg-white p-6">
+                <p className="text-xs font-semibold uppercase tracking-[0.24em] text-slate-600">
+                  Cierre del trabajo
+                </p>
+                <div className="mt-4">
+                  <BulletGroup items={project.conclusion.takeaways} />
+                </div>
               </div>
             </div>
           </div>
         </SectionCard>
 
-        <SectionCard
-          id="reflexion-final"
-          eyebrow="13. Cierre"
-          title="Reflexión final / criterio de verificación"
-        >
-          <div className="grid gap-6 xl:grid-cols-[1.1fr_0.9fr]">
-            <div className="rounded-[1.75rem] border border-emerald-100 bg-emerald-50/85 p-6">
-              <p className="text-xs font-semibold uppercase tracking-[0.24em] text-emerald-800">
-                Criterio de verificación disponible
+        <SectionCard id="referencias" eyebrow="13. Referencias" title="Referencias">
+          <div className="grid gap-6 xl:grid-cols-[0.45fr_1.55fr]">
+            <div className="rounded-[1.75rem] border border-slate-200 bg-slate-50/85 p-6">
+              <p className="text-xs font-semibold uppercase tracking-[0.24em] text-slate-600">
+                Sección completada
               </p>
-              <p className="mt-4 text-lg leading-8 text-slate-700">
-                {project.finalReflection.verification}
+              <p className="mt-4 text-base leading-7 text-slate-700">
+                {project.references.intro}
               </p>
             </div>
-            <PendingCard
-              title="Reflexión final"
-              note={project.finalReflection.reflectionNote}
-            />
+            <div className="rounded-[1.75rem] border border-slate-200 bg-white p-6">
+              <p className="text-xs font-semibold uppercase tracking-[0.24em] text-slate-600">
+                Listado bibliográfico
+              </p>
+              <div className="mt-4">
+                <ReferenceList items={project.references.entries} />
+              </div>
+            </div>
           </div>
         </SectionCard>
       </main>

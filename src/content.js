@@ -1,7 +1,8 @@
 export const project = {
   title:
     "Diseño e implementación de una experiencia de aprendizaje mediada por TIC para el fortalecimiento de la comprensión lectora crítica en estudiantes de grado 5° del Colegio Los Ángeles",
-  course: "Diseño, prototipado y testeo de experiencias de aprendizaje (Design Thinking + TIC)",
+  course:
+    "Diseño, prototipado y testeo de experiencias de aprendizaje (Design Thinking + TIC)",
   authors: [
     "Dairo de J. Castro C.",
     "David E. Velasco G.",
@@ -115,6 +116,13 @@ export const project = {
         "Kahoot",
         "Padlet",
       ],
+      resource: {
+        title: "Actividad aplicada en Genially",
+        description:
+          "Se integra como evidencia de prototipado una actividad desarrollada en Genially, vinculada a la experiencia de lectura interactiva implementada en esta fase.",
+        url: "https://view.genially.com/69ee96d14e5b9c9aba896690",
+        cta: "Abrir recurso en Genially",
+      },
     },
     {
       id: "testear",
@@ -133,7 +141,12 @@ export const project = {
       findings: [
         "En el documento, esta fase aparece formulada como evaluación permanente de la propuesta.",
       ],
-      tools: ["Google Forms", "Portafolio digital", "Rúbricas", "Listas de verificación"],
+      tools: [
+        "Google Forms",
+        "Portafolio digital",
+        "Rúbricas",
+        "Listas de verificación",
+      ],
     },
   ],
   activities: [
@@ -160,7 +173,11 @@ export const project = {
       duration: "Dos sesiones de 60 minutos",
       description:
         "Debate virtual sobre el propósito del autor en un anuncio, una noticia o un fragmento literario, usando evidencias del texto para argumentar.",
-      tools: ["Google Meet o Zoom", "Pizarra digital o Jamboard", "Google Classroom"],
+      tools: [
+        "Google Meet o Zoom",
+        "Pizarra digital o Jamboard",
+        "Google Classroom",
+      ],
       roles:
         "Equipos de cuatro estudiantes; el docente actúa como moderador.",
     },
@@ -280,43 +297,86 @@ export const project = {
     "La propuesta deja constancia de autoría personal y del uso crítico de la herramienta.",
   ],
   references: {
-    status: "Pendiente por completar",
-    note:
-      "El apartado “Referencias” aparece como encabezado en el archivo base, pero no contiene el desarrollo bibliográfico final.",
-    citedAuthors: [
-      "Solé (1992)",
-      "Goodman (1982)",
-      "Smith (1990)",
-      "Cassany (2006)",
-      "Freire (1984)",
-      "Cabero (2007)",
-      "Coll, Mauri y Onrubia (2008)",
-      "Brown (2008)",
-      "Razzouk y Shute (2012)",
-      "Hernández Sampieri, Fernández y Baptista (2014)",
-      "Creswell (2014)",
-      "Denzin y Lincoln (2012)",
-      "Kemmis y McTaggart (1988)",
-      "Elliott (1993)",
-      "García Ferrando (1993)",
-      "Bisquerra (2004)",
-      "Sabino (1992)",
-      "Ausubel (1983)",
-      "Vygotsky (1978)",
-      "Ministerio de Educación Nacional (2013)",
+    intro:
+      "Se integra a continuación el listado bibliográfico suministrado para completar la sección de referencias del portafolio.",
+    entries: [
+      {
+        text: "Almenara, J. C. (2006). Nuevas tecnologías aplicadas a la educación. McGraw-Hill Interamericana de España.",
+      },
+      {
+        text: "Alzina, R. B. (2019). Metodología de la investigación educativa. La Muralla.",
+      },
+      {
+        text: "Casas Anguita, J., Repullo Labrador, J. R., & Donado Campos, J. (2003). La encuesta como técnica de investigación. Elaboración de cuestionarios y tratamiento estadístico de los datos (I). Atención Primaria, 31(8), 527–538.",
+        url: "https://doi.org/10.1016/s0212-6567(03)70728-8",
+      },
+      {
+        text: "Coll, C., Mauri Majós, M. T., & Onrubia Goñi, J. (2008). Análisis de los usos reales de las TIC en contextos educativos formales: una aproximación socio-cultural. Revista Electrónica de Investigación Educativa, 10(1), 1–18.",
+        url: "https://www.scielo.org.mx/scielo.php?script=sci_arttext&pid=S1607-40412008000100001",
+      },
+      {
+        text: "CPU-e, Revista de Investigación Educativa. (s/f). Redalyc.org. Recuperado el 27 de abril de 2026.",
+        url: "https://www.redalyc.org/pdf/2831/283121724001.pdf",
+      },
+      {
+        text: "Creswell, J. W. (2014). Research Design: Qualitative, Quantitative and Mixed Methods Approaches (4th ed.). Thousand Oaks, CA: Sage.",
+        url: "https://www.scirp.org/reference/ReferencesPapers?ReferenceID=1964849",
+      },
+      {
+        text: "D’Avolio, C. (2006). Cassany, Daniel (2006) Tras las líneas. Sobre la lectura contemporánea. Revista Latinoamericana de Estudios del Discurso, 6(2), 97–103.",
+        url: "https://dialnet.unirioja.es/servlet/articulo?codigo=5959020",
+      },
+      {
+        text: "Denzin, N. K., & Lincoln, Y. (2012). Manual de investigación cualitativa. Gedisa.",
+      },
+      {
+        text: "Eduteka-Universidad ICESI. (s/f). Competencias TIC para el desarrollo profesional docente. Eduteka. Recuperado el 27 de abril de 2026.",
+        url: "https://eduteka.icesi.edu.co/articulos/competencias-tic",
+      },
+      {
+        text: "Elliott, J., & Bernárdez, P. M. (2005). El cambio educativo desde la investigación-acción. Ediciones Morata.",
+      },
+      {
+        text: "Freire, P. (1998). La importancia de leer y el proceso de liberación.",
+      },
+      {
+        text: "Goodman, K. S. (1982). Nuevas perspectivas sobre los procesos de lectura y escritura.",
+        url: "https://books.google.com.co/books?id=Fk36LAU4wwoC&lpg=PA342&hl=es&pg=PA342#v=onepage&q&f=false",
+      },
+      {
+        text: "Marcos, S. A., & Gallart, I. S. (1992). Estrategias de lectura. Editorial.",
+      },
+      {
+        text: "Miles, M. B., Huberman, A. M., & Saldana, J. M. (2013). Qualitative Data Analysis: A Methods Sourcebook (3a ed.). SAGE Publications.",
+      },
+      {
+        text: "Sabino, C. (1992). Panapo, Caracas, 1992, 216 págs. Publicado también por Ed. Panamericana.",
+      },
+      {
+        text: "Sampieri, R. H., Collado, C. F., & Lucio, P. B. (2014). Metodología de la investigación. McGraw Hill España.",
+      },
+      {
+        text: "Vygotskii, L. S. (1978). Mind in Society: Development of Higher Psychological Processes (M. Cole, V. John-Steiner, S. Scribner, & E. Souberman, Eds.). Harvard University Press.",
+      },
     ],
   },
   videoPitch: {
-    status: "Pendiente por completar",
-    note:
-      "En el archivo base no se encontró un enlace ni una descripción del video pitch.",
+    localSrc: "/video/resumen.mp4",
   },
-  finalReflection: {
-    verification:
-      "La evidencia de verificación disponible corresponde a una validación inicial: la primera actividad mediada por Genially mostró mayor motivación, participación y avances en interpretación, aunque la implementación completa no se autorizó institucionalmente.",
-    reflectionStatus: "Pendiente por completar",
-    reflectionNote:
-      "El documento no incluye una reflexión final explícita como cierre independiente.",
+  conclusion: {
+    summary: [
+      "Los resultados diagnósticos confirman la pertinencia de una propuesta mediada por TIC: la lectura presenta baja frecuencia, dificultades en niveles inferenciales y críticos, y una motivación limitada frente a formatos tradicionales.",
+      "Al mismo tiempo, la encuesta muestra una alta disposición del estudiantado hacia herramientas digitales e interactivas, lo que respalda la integración de recursos como Genially, Padlet, Kahoot y Canva dentro de la experiencia de aprendizaje.",
+      "La validación inicial de la primera actividad pedagógica evidenció mayor participación, interés y mejores respuestas frente a tareas de comprensión explícita e inferencial, lo que sugiere que la propuesta tiene potencial para fortalecer la comprensión lectora crítica en este contexto.",
+      "Aunque la implementación completa no pudo desarrollarse por restricciones institucionales, el trabajo deja una ruta metodológica y pedagógica estructurada, replicable y susceptible de aplicación futura en condiciones más favorables.",
+    ],
+    takeaways: [
+      "La problemática identificada no solo exige leer más, sino leer con mayor profundidad crítica.",
+      "Las TIC funcionan como mediación pedagógica pertinente cuando se articulan con objetivos claros y metodologías activas.",
+      "La propuesta queda fundamentada y lista para nuevas fases de aplicación, seguimiento y evaluación.",
+    ],
+    validation:
+      "La evidencia disponible corresponde a una validación inicial, pero es suficiente para mostrar coherencia entre el diagnóstico, el diseño pedagógico y la respuesta positiva observada en la primera experiencia implementada.",
   },
 };
 
@@ -332,6 +392,6 @@ export const navigation = [
   { id: "evidencias", label: "Evidencias" },
   { id: "video-pitch", label: "Video Pitch" },
   { id: "uso-etico", label: "IA ética" },
+  { id: "conclusiones", label: "Conclusiones" },
   { id: "referencias", label: "Referencias" },
-  { id: "reflexion-final", label: "Reflexión final" },
 ];

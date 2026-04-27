@@ -13,34 +13,16 @@ Portafolio digital académico construido con Vite, React y Tailwind CSS a partir
 npm install
 ```
 
-Si en Windows tu instalación global de `npm` presenta conflictos, puedes usar directamente el binario de Laragon:
-
-```powershell
-& 'C:\laragon\bin\nodejs\node-v22\npm.cmd' install
-```
-
 ## Desarrollo local
 
 ```powershell
 npm run dev
 ```
 
-O con el binario de Laragon:
-
-```powershell
-& 'C:\laragon\bin\nodejs\node-v22\npm.cmd' run dev
-```
-
 ## Compilación para producción
 
 ```powershell
 npm run build
-```
-
-O con el binario de Laragon:
-
-```powershell
-& 'C:\laragon\bin\nodejs\node-v22\npm.cmd' run build
 ```
 
 La salida compilada se genera en la carpeta `dist/`.
@@ -74,3 +56,4 @@ No se requieren variables de entorno para este proyecto.
 - `src/components/`: componentes reutilizables
 - `public/branding/`: logos institucionales usados en la portada
 - `public/evidencias/`: capturas de la encuesta diagnostica
+- `public/video/`: video pitch integrado en la landing page

@@ -55,6 +55,28 @@ export default function PhaseCard({ phase }) {
           ))}
         </div>
       </div>
+
+      {phase.resource ? (
+        <div className="rounded-[1.5rem] border border-amber-200 bg-[linear-gradient(180deg,rgba(255,251,235,0.96),rgba(255,255,255,0.98))] p-5">
+          <p className="text-xs font-semibold uppercase tracking-[0.24em] text-amber-800">
+            Recurso aplicado
+          </p>
+          <h4 className="mt-3 font-serif-display text-2xl text-slate-900">
+            {phase.resource.title}
+          </h4>
+          <p className="mt-3 text-base leading-7 text-slate-700">
+            {phase.resource.description}
+          </p>
+          <a
+            href={phase.resource.url}
+            target="_blank"
+            rel="noreferrer"
+            className="mt-5 inline-flex rounded-full border border-amber-300 bg-white px-5 py-3 text-sm font-semibold text-amber-900 transition hover:bg-amber-50"
+          >
+            {phase.resource.cta}
+          </a>
+        </div>
+      ) : null}
     </div>
   );
 }
